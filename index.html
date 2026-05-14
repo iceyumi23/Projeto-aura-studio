@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Aura | Luxo Silencioso em Arquitetura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Src/CSS/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">Studio Aura</a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="#portfolio">Portfólio</a>
+          <a href="#processo">Processo</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="button button-ghost" href="#contato">Solicitar Orçamento</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <video class="hero-video" src="Src/Assets/interior-dark-video.mp4" autoplay muted loop playsinline></video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="eyebrow">Onde o luxo encontra a alma.sofisticados</span>
+          <h1>Onde o luxo encontra a alma.</h1>
+          <p>Arquitetura de alto padrão e interiores curados no coração de São Paulo. Projetos que transcendem a estética e tocam a essência.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#portfolio">Descubra o Estúdio</a>
+            <a class="button button-ghost" href="#contato">Fale Conosco</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="build-sequence" id="sequencia">
+        <div class="build-sequence-container">
+          <video 
+            class="build-sequence-video" 
+            src="Src/Assets/video-camadas.mp4" 
+            muted 
+            playsinline 
+            preload="auto"
+          ></video>
+          <div class="build-sequence-overlay"></div>
+          
+          <!-- Content Blocks -->
+          <div class="build-block build-block-1" data-position="0.15">
+            <div class="build-block-content">
+              <span class="eyebrow">Fase Um</span>
+              <h3>Curadoria de Essência</h3>
+              <p>Iniciamos com uma investigação profunda da identidade do espaço e do seu habitante.</p>
+            </div>
+          </div>
+          
+          <div class="build-block build-block-2" data-position="0.5">
+            <div class="build-block-content">
+              <span class="eyebrow">Fase Dois</span>
+              <h3>Materialidade e Luz</h3>
+              <p>Selecionamos materiais autênticos e calibramos a iluminação para atmosfera perfeita.</p>
+            </div>
+          </div>
+          
+          <div class="build-block build-block-3" data-position="0.82">
+            <div class="build-block-content">
+              <span class="eyebrow">Fase Três</span>
+              <h3>Harmonia Final</h3>
+              <p>Execução precisa com qualidade artesanal, transformando visão em realidade tangível.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-section">
+        <div class="container video-grid">
+          <div class="video-text">
+            <span class="eyebrow">Experiência Atmosférica</span>
+            <h2>Camadas de luz, matéria e silêncio.</h2>
+            <p>Nossa abordagem é guiada pela curadoria de materiais, luz e mobiliário para criar ambientes que funcionam como obras de arte habitáveis.</p>
+          </div>
+          <div class="video-frame">
+            <video src="Src/Assets/video-camadas.mp4" autoplay muted loop playsinline></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section" id="processo">
+        <div class="container section-head">
+          <span class="eyebrow">Metodologia</span>
+          <h2>Nosso Processo</h2>
+        </div>
+        <div class="container process-grid">
+          <article class="process-card">
+            <span class="process-number">01</span>
+            <h3>Curadoria</h3>
+            <p>Identificamos o DNA do projeto, selecionamos materiais autênticos e desenhamos uma narrativa sensorial para cada ambiente.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">02</span>
+            <h3>Design</h3>
+            <p>Desenvolvemos soluções técnicas e estéticas que equilibram conforto, funcionalidade e atmosfera arquitetônica.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">03</span>
+            <h3>Execução</h3>
+            <p>Coordenamos a entrega com precisão para garantir que cada detalhe seja executado com rigor e qualidade artesanal.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="portfolio-section" id="portfolio">
+        <div class="container section-head">
+          <span class="eyebrow">Projetos em destaque</span>
+          <h2>Portfólio</h2>
+        </div>
+        <div class="portfolio-grid">
+          <div class="portfolio-item"><img src="Src/Assets/projeto-sala.png" alt="Sala residencial de luxo" /></div>
+          <div class="portfolio-item tall"><img src="Src/Assets/projeto-quarto.png" alt="Quarto premium com design contemporâneo" /></div>
+          <div class="portfolio-item wide"><img src="Src/Assets/projeto-cozinha.png" alt="Cozinha sofisticada em projeto de interiores" /></div>
+          <div class="portfolio-item"><img src="Src/Assets/projeto-biblioteca.png" alt="Biblioteca com painéis escuros e iluminação suave" /></div>
+          <div class="portfolio-item"><img src="Src/Assets/projeto-banheiro.png" alt="Banheiro de alto padrão com materiais nobres" /></div>
+          <div class="portfolio-item"><img src="Src/Assets/projeto-terracota.png" alt="Projeto comercial com atmosfera acolhedora" /></div>
+        </div>
+      </section>
+
+      <section class="about-section" id="sobre">
+        <div class="container about-grid">
+          <div class="about-copy">
+            <span class="eyebrow">Sobre a fundadora</span>
+            <h2>Marina Vasconcelos</h2>
+            <p>Arquiteta de alto padrão, Marina lidera projetos residenciais e corporativos em São Paulo com uma sensibilidade editorial e atenção a cada materialidade.</p>
+            <p>Seu trabalho privilegia composições limpas, texturas naturais e iluminação precisa para criar espaços que parecem silenciosamente luxuosos.</p>
+            <p>O Studio Aura nasce da convicção de que um interior deve ser uma extensão íntima da personalidade de quem vive o lugar.</p>
+            <span class="signature">M. Vasconcelos</span>
+          </div>
+          <div class="about-visual">
+            <div class="photo-frame"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial-section">
+        <div class="container section-head">
+          <span class="eyebrow">Experiência</span>
+          <h2>O que dizem nossos clientes</h2>
+        </div>
+        <div class="container testimonial-shell">
+          <div class="testimonial-slider" data-slider>
+            <article class="testimonial-card active">
+              <p>"O Studio Aura não entregou apenas um projeto, mas uma nova forma de experienciar minha casa. Cada textura, cada luz, parece ter sido pensada para me trazer paz."</p>
+              <footer>Ricardo P., Penthouse Jardins</footer>
+            </article>
+            <article class="testimonial-card">
+              <p>"O cuidado com cada detalhe e a direção estética criaram um ambiente de extremo conforto e presença. A execução foi impecável."</p>
+              <footer>Luisa C., Residência Vila Madalena</footer>
+            </article>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-button" data-prev aria-label="Testemunho anterior">‹</button>
+            <div class="slider-dots">
+              <button class="dot active" data-dot="0"></button>
+              <button class="dot" data-dot="1"></button>
+            </div>
+            <button class="slider-button" data-next aria-label="Próximo testemunho">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contato">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <span class="eyebrow">Contato</span>
+            <h2>Vamos criar algo excepcional?</h2>
+            <p>Agende uma reunião de apresentação ou solicite um orçamento personalizado para o seu projeto mais exclusivo.</p>
+            <div class="contact-details">
+              <div><strong>WhatsApp</strong><a href="https://wa.me/5511999999999" target="_blank" rel="noreferrer">+55 11 99999-9999</a></div>
+              <div><strong>E-mail</strong><a href="mailto:contato@studioaura.com">contato@studioaura.com</a></div>
+            </div>
+          </div>
+          <form class="contact-form" action="#" novalidate>
+            <label>
+              Nome completo
+              <input type="text" placeholder="Seu nome" required />
+            </label>
+            <label>
+              E-mail profissional
+              <input type="email" placeholder="seu@exemplo.com" required />
+            </label>
+            <label>
+              Tipo de projeto
+              <select>
+                <option>Residencial</option>
+                <option>Comercial</option>
+                <option>Hospitalidade</option>
+                <option>Outro</option>
+              </select>
+            </label>
+            <label>
+              Mensagem
+              <textarea rows="4" placeholder="Descreva sua intenção"></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Studio Aura — uma presença discreta em cada projeto.</p>
+        <div class="footer-links">
+          <a href="#home">Início</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="Src/Js/main.js"></script>
+</body>
+</html>

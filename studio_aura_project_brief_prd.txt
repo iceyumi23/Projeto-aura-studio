@@ -1,0 +1,31 @@
+# Project Brief: Studio Aura Landing Page
+
+## Project Overview
+Studio Aura is a high-end interior design and architecture firm based in São Paulo, led by architect Marina Vasconcelos. The goal is to create a digital presence that reflects the "quiet luxury" philosophy of the studio, offering an immersive experience for potential clients looking for curated, sophisticated, and bespoke design solutions.
+
+## Brand Identity & Aesthetic
+*   **Concept:** Quiet luxury, boutique hotel elegance, art gallery minimalism.
+*   **Visual Direction:** Dark mode, monochromatic base with gold/warm metallic accents.
+*   **Typography:** High-contrast serif (Bodoni Moda) for headlines to convey luxury; clean sans-serif (Inter/Geist) for body text to ensure readability.
+*   **Tone of Voice:** Professional, sophisticated, visionary, and detail-oriented.
+
+## Target Audience
+High-net-worth individuals in São Paulo and international clients seeking premium interior design services that prioritize "essence" and "timelessness" over trends.
+
+## Core Features & Sections
+1.  **Immersive Hero:** Background video integration with a powerful headline ("Onde o luxo encontra a alma").
+2.  **Process (Metodologia):** 3-stage curated journey (Curadoria, Design, Execução).
+3.  **Portfolio:** A visually driven gallery of at least 6 high-end projects.
+4.  **About (Marina Vasconcelos):** A biographical section to establish authority and trust.
+5.  **Testimonials:** Social proof through high-profile client experiences.
+6.  **Conversion:** Integrated contact form and direct WhatsApp link for immediate inquiry.
+
+## Technical Requirements
+*   **Responsiveness:** Desktop-first design with a fluid mobile experience.
+*   **Performance:** Optimized video backgrounds and image rendering.
+*   **Design System:** Unified tokens for colors, spacing, and typography (Studio Aura DS).
+
+## Success Metrics
+*   Conversion rate of visitors to project inquiries.
+*   Time spent on page (engagement with portfolio and process).
+*   Visual alignment with the brand’s high-standard physical projects.
